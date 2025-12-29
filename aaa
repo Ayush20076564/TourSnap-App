@@ -1,0 +1,11 @@
+ <key>NSCameraUsageDescription</key>
+  <string>TourSnap needs camera access to add photos to your journal.</string>
+
+  <key>NSPhotoLibraryUsageDescription</key>
+  <string>TourSnap needs photo library access to select photos for your journal.</string>
+
+  <key>NSPhotoLibraryAddUsageDescription</key>
+  <string>TourSnap needs permission to save photos to your library.</string>
+
+  <key>NSContactsUsageDescription</key>
+  <string>TourSnap needs contacts access to select your Safety Buddy.</string>
